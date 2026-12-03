@@ -1,23 +1,23 @@
-![banner](assets/profile-banner.png)
+![Hack15951 banner](https://raw.githubusercontent.com/Hack15951/Hack15951/main/assets/profile-banner.png)
 
 # Hack15951
 
-> 二次元上班中：写代码、修 CI、偶尔发呆。
+> Cute office worker mode: writing code, fixing CI, and occasionally buffering.
 
-我是一个喜欢折腾工具链、静态站和工程化流程的开发者。
+I'm a developer who enjoys toolchains, static sites, and engineering automation.
 
-这里记录我的项目、博客、踩坑记录，以及一些「怎么又跑挂了」的修复过程。
+This profile records my projects, blog posts, debugging notes, and small lessons from making things work.
 
-## 当前在做
+## Currently
 
-- 维护个人博客：Hugo + PaperMod + GitHub Pages
-- 整理 CI/CD 和自动部署流程
-- 做工具链、静态站和工程化实践记录
+- Maintaining a personal blog: Hugo + PaperMod + GitHub Pages
+- Building CI/CD and automated deployment workflows
+- Writing about toolchains, static sites, and engineering practices
 
-## 项目
+## Projects
 
-- [Blog](https://github.com/Hack15951/Blog) - 个人博客静态站
-- [Pages](https://Hack15951.github.io/Blog/) - 博客在线地址
+- [Blog](https://github.com/Hack15951/Blog) - personal blog source
+- [Pages](https://Hack15951.github.io/Blog/) - published blog
 
 ## Links
 
